@@ -282,7 +282,6 @@ How to use this webapp https://www.youtube.com/watch?v=LcaktdVzQUs
  
 <button onclick="resetAll()">Reset All</button>
 <button onclick="randomHexagram()">Random</button>
-<button onclick="unlockAccess()">Unlock Full Access</button>
 
 <!-- KEEP REST OF YOUR LAST WORKING CODE BELOW THIS LINE -->
 
@@ -403,19 +402,6 @@ let symptomFilters={};
 const MERIDIANS=["LU","LI","ST","SP","HT","SI","UB","KD","PC","TW","GB","LR"];
 const symptomNames=["Line 6","Line 5","Line 4","Line 3","Line 2","Line 1","General"];
 const symptomCols=[17,18,19,20,21,22,23];
-
-/* 🔒 PAYWALL */
-let isPaidUser = false;
-
-let freeCategories = ["T-Tonify Qi","T-Tonify Yin"];
-
-/* ✅ ACTIVE MEMBERSHIP YEARS (rolling 3 years) /* CHANGE ACTIVE YEARS HERE <---------------------------- */
-const ACTIVE_YEARS = ["2026","2027","2028"];
-
-/* CHECK USER ACCESS */
-if(ACTIVE_YEARS.includes(localStorage.getItem("paidYear"))){
-  isPaidUser = true;
-}
 
   
 /* RESET */
@@ -819,10 +805,6 @@ cats.forEach(cat=>{
 
 orderedCats.forEach(cat=>{
 
-  if(!isPaidUser && !freeCategories.includes(cat)){
-    return;
-  }
-
   grouped[cat].sort((a,b)=>b.score-a.score);
 
   let head=document.createElement("div");
@@ -940,21 +922,7 @@ function unlockAccess(){
     "tcm10": "2026"
   };
 
-  if(VALID_CODES[code]){
-    
-    let year = VALID_CODES[code];
-
-    isPaidUser = true;
-    localStorage.setItem("paidYear", year);
-
-    alert("Access unlocked for " + year);
-    renderFormulas();
-
-  } else {
-    alert("Incorrect code");
-  }
-}
-  
+ 
 window.onload = () => {
   loadAbbreviations();
   loadAll();
