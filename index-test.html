@@ -1,4 +1,3 @@
-Index (final) v2 Backup
 
 <!DOCTYPE html>
 <html>
@@ -42,7 +41,7 @@ justify-content:center;
 gap:30px;
 margin-top:20px;
 align-items:flex-start;
-flex-wrap:wrap; /* prevents disappearing on smaller screens */
+flex-wrap:wrap;
 }
 
 .hex-block { width:220px; }
@@ -56,25 +55,29 @@ margin:10px 0;
 }
 
 .marker {
-  width:25px;
-  display:flex;
-  justify-content:center;
-  align-items:center;
+width:25px;
+display:flex;
+justify-content:center;
+align-items:center;
 }
 
 .circle {
-width:16px;height:16px;border-radius:50%;
-background:#ccc;font-size:10px;
-display:flex;align-items:center;justify-content:center;
+width:16px;
+height:16px;
+border-radius:50%;
+background:#ccc;
+font-size:10px;
+display:flex;
+align-items:center;
+justify-content:center;
 cursor:pointer;
 }
 
 .line {
-  width:120px;
-  height:14px;
+width:120px;
+height:14px;
 }
 
-/* 🔥 FIXED YIN/YANG */
 .yang {
 background:black;
 }
@@ -100,7 +103,11 @@ border-radius:10px;
 font-size:10px;
 cursor:pointer;
 }
-.tag.active { background:#333;color:white; }
+
+.tag.active {
+background:#333;
+color:white;
+}
 
 /* TRIGRAM */
 .trigram-box {
@@ -130,7 +137,9 @@ padding:6px;
 cursor:pointer;
 }
 
-.hidden { display:none; }
+.hidden {
+display:none;
+}
 
 /* FORMULA */
 .formula-row {
@@ -143,40 +152,41 @@ cursor:pointer;
 .formula-tags { width:50%; }
 
 #formula-list {
-  max-height: 700px;
-  overflow-y: auto;
+max-height:700px;
+overflow-y:auto;
 }
-  
+
 .search-wrapper {
-  position:relative;
-  display:inline-block;
+position:relative;
+display:inline-block;
 }
 
 .search-wrapper input {
-  width:250px;
-  padding:4px 18px 4px 4px;
-  font-size:10px;
+width:250px;
+padding:4px 18px 4px 4px;
+font-size:10px;
 }
 
 #clear-search {
-  position:absolute;
-  right:4px;
-  top:50%;
-  transform:translateY(-50%);
-  font-size:10px;
-  cursor:pointer;
-  color:#888;
-  display:none;
+position:absolute;
+right:4px;
+top:50%;
+transform:translateY(-50%);
+font-size:10px;
+cursor:pointer;
+color:#888;
+display:none;
 }
 
 #clear-search:hover {
-  color:black;
+color:black;
 }
-  
+
 /* POPUP */
 .popup {
 position:fixed;
-top:50%; left:50%;
+top:50%;
+left:50%;
 transform:translate(-50%,-50%);
 background:white;
 padding:20px;
@@ -194,13 +204,14 @@ margin:6px;
 position:relative;
 vertical-align:top;
 }
+
 .dropdown button {
 font-size:11px;
 padding:6px 10px;
 border-radius:6px;
 cursor:pointer;
 }
-  
+
 .dropdown-content {
 display:none;
 position:absolute;
@@ -209,39 +220,26 @@ border:1px solid #ccc;
 max-height:200px;
 overflow:auto;
 padding:8px;
-z-index:100;
+z-index:9999;
 min-width:180px;
 }
 
-/* 🔥 CLINICAL TOOLBAR */
+/* CLINICAL TOOLBAR */
 .filter-bar {
-  display:flex;
-  align-items:center;
-  flex-wrap:wrap;   /* allows wrapping instead of clipping */
-  gap:10px;
+display:flex;
+align-items:center;
+flex-wrap:wrap;
+gap:10px;
 }
 
-/* keep dropdowns inline */
-.dropdown {
-  display:inline-block;
-  position:relative;
-}
-
-/* make sure dropdown panels float ABOVE everything */
-.dropdown-content {
-  position:absolute;
-  z-index:9999;   /* 🔥 prevents clipping */
-}
-
-/* reset button style */
 .filter-bar button {
-  padding:4px 8px;
-  font-size:10px;
-  border-radius:6px;
-  border:1px solid #ccc;
-  background:#eee;
-  cursor:pointer;
-  white-space:nowrap;
+padding:4px 8px;
+font-size:10px;
+border-radius:6px;
+border:1px solid #ccc;
+background:#eee;
+cursor:pointer;
+white-space:nowrap;
 }
 
 #symptom-filters {
@@ -258,32 +256,32 @@ gap:6px;
 <h2>Plum Blossom TCM</h2>
 
 <div class="message-box">
-<p>
-Welcome.  This tool is designed to help you study Traditional Chinese Medicine (TCM) and explores where TCM intersects Chinese Metaphysics (CM), at the trigrams, but there are probably many other points.
-<p>
 
 <p>
-To access the full tool click on the "Unlock Full Access" button. The password for 2026 is 'tcm10'.  The password for 2027 is 'tcm2027'.  Work will be done to remove this password access completely.
+Welcome. This tool is designed to help you study Traditional Chinese Medicine (TCM) and explores where TCM intersects Chinese Metaphysics (CM), at the trigrams, but there are probably many other points.
 </p>
-  
+
+<p>
+This tool is freely available for everyone to explore and study. All features and formula categories are accessible without a password.
+</p>
+
 <p>
 Educational & Philosophical Use Only: This free I Ching and TCM correlation tool is a non-commercial study resource. Content is for philosophical reflection and academic reference only and does not constitute medical, psychological, or professional advice. Always consult a qualified healthcare provider for health concerns.
 </p>
 
 <p>
-Study Reference Only: Verify all acupuncture point selections, anatomical safety precautions, herbal ingredients, contraindications, and Canadian regulatory restrictions against official texts before clinical application.  Hexagram summaries, study point combinations, and channel correlations represent traditional philosophical interpretations, not medical diagnosis or clinical directives.
+Study Reference Only: Verify all acupuncture point selections, anatomical safety precautions, herbal ingredients, contraindications, and Canadian regulatory restrictions against official texts before clinical application. Hexagram summaries, study point combinations, and channel correlations represent traditional philosophical interpretations, not medical diagnosis or clinical directives.
 </p>
-  
+
 <p>
-How to use this webapp https://www.youtube.com/watch?v=LcaktdVzQUs
+How to use this webapp:
+https://www.youtube.com/watch?v=LcaktdVzQUs
 </p>
 
 </div>
- 
+
 <button onclick="resetAll()">Reset All</button>
 <button onclick="randomHexagram()">Random</button>
-
-<!-- KEEP REST OF YOUR LAST WORKING CODE BELOW THIS LINE -->
 
 <div class="container">
 
@@ -334,23 +332,15 @@ How to use this webapp https://www.youtube.com/watch?v=LcaktdVzQUs
 
 <!-- FILTER TOOLBAR -->
 <div class="section">
+<div class="filter-bar">
 
-  <div class="filter-bar">
+<div id="meridian-filter"></div>
+<div id="symptom-filters"></div>
 
-    <!-- Meridians -->
-    <div id="meridian-filter"></div>
-
-    <!-- Symptoms -->
-    <div id="symptom-filters"></div>
-
-    <!-- Reset -->
-    <button onclick="resetFilters()">Reset</button>
-
-  </div>
+<button onclick="resetFilters()">Reset</button>
 
 </div>
-
- 
+</div>
 
 <!-- FORMULAS -->
 <div class="section">
@@ -362,27 +352,26 @@ Formulas (<span id="formula-count">0</span>)
 </h3>
 
 <div class="search-wrapper">
-  <input 
-    type="text" 
-    id="search-bar"
-    placeholder="Search formula..."
-    oninput="handleSearchInput()"
-  >
-  <span id="clear-search" onclick="clearSearch()">✕</span>
+<input
+type="text"
+id="search-bar"
+placeholder="Search formula..."
+oninput="handleSearchInput()"
+>
+<span id="clear-search" onclick="clearSearch()">✕</span>
 </div>
 
 </div>
 
 <div id="formula-list"></div>
-
 <div id="popup" class="popup hidden"></div>
 
 </div>
 
 <!-- ABBREVIATIONS -->
 <div class="section" id="notes-section">
-  <h3>Notes</h3>
-  <div id="abbrev-table"></div>
+<h3>Notes</h3>
+<div id="abbrev-table"></div>
 </div>
 
 <script>
@@ -403,7 +392,8 @@ const MERIDIANS=["LU","LI","ST","SP","HT","SI","UB","KD","PC","TW","GB","LR"];
 const symptomNames=["Line 6","Line 5","Line 4","Line 3","Line 2","Line 1","General"];
 const symptomCols=[17,18,19,20,21,22,23];
 
-  
+/* PUBLIC ACCESS: no password or membership check is required. */
+
 /* RESET */
 function resetFilters(){
 activeMeridians=[...MERIDIANS];
@@ -415,26 +405,32 @@ renderFormulas();
 
 function resetAll(){
 
-  /* reset hexagram */
-  lines = [1,1,1,1,1,1];
-  moving = [false,false,false,false,false,false];
+lines=[1,1,1,1,1,1];
+moving=[false,false,false,false,false,false];
 
-  /* reset filters */
-  resetFilters();
-  clearSearch();
-  
-  /* redraw everything */
-  update();
+resetFilters();
+clearSearch();
+update();
 }
-  
+
 /* HEXAGRAM LOGIC */
 function getBinary(a){ return a.join(""); }
-function getOutcome(){ return lines.map((v,i)=> moving[i]? (v?0:1):v); }
-function getNuclear(){ return [lines[1],lines[2],lines[3],lines[2],lines[3],lines[4]]; }
-function findHex(bin){ return hexData.find(h=>h.binary===bin); }
+
+function getOutcome(){
+return lines.map((v,i)=>moving[i]?(v?0:1):v);
+}
+
+function getNuclear(){
+return [lines[1],lines[2],lines[3],lines[2],lines[3],lines[4]];
+}
+
+function findHex(bin){
+return hexData.find(h=>h.binary===bin);
+}
 
 /* DRAW */
 function drawOriginal(hex){
+
 let c=document.getElementById("original");
 c.innerHTML="";
 
@@ -443,14 +439,13 @@ for(let i=5;i>=0;i--){
 let row=document.createElement("div");
 row.className="row";
 
-/* LEFT MARKER (fixed width) */
 let left=document.createElement("div");
 left.className="marker";
 
 let circle=document.createElement("div");
 circle.className="circle";
 
-if(moving[i]) circle.innerText=lines[i] ? "O" : "X";
+if(moving[i]) circle.innerText=lines[i]?"O":"X";
 
 circle.onclick=()=>{
 moving[i]=!moving[i];
@@ -459,16 +454,14 @@ update();
 
 left.appendChild(circle);
 
-/* LINE */
 let line=document.createElement("div");
-line.className="line "+(lines[i] ? "yang":"yin");
+line.className="line "+(lines[i]?"yang":"yin");
 
 line.onclick=()=>{
 lines[i]=lines[i]?0:1;
 update();
 };
 
-/* RIGHT MARKER (fixed width) */
 let right=document.createElement("div");
 right.className="marker";
 
@@ -477,7 +470,6 @@ if(i+1===hex.subject) right.innerText="S";
 if(i+1===hex.object) right.innerText="O";
 }
 
-/* 🔥 FORCE PERFECT ALIGNMENT */
 row.appendChild(left);
 row.appendChild(line);
 row.appendChild(right);
@@ -487,16 +479,17 @@ c.appendChild(row);
 }
 
 function drawStatic(id,a){
+
 let c=document.getElementById(id);
 c.innerHTML="";
 
 for(let i=5;i>=0;i--){
 
 let row=document.createElement("div");
-row.className="row";  // 🔥 THIS WAS MISSING
+row.className="row";
 
 let line=document.createElement("div");
-line.className="line "+(a[i] ? "yang":"yin");
+line.className="line "+(a[i]?"yang":"yin");
 
 row.appendChild(line);
 c.appendChild(row);
@@ -505,8 +498,12 @@ c.appendChild(row);
 
 /* TAGS */
 function renderTags(id,str){
-let c=document.getElementById(id); c.innerHTML="";
+
+let c=document.getElementById(id);
+c.innerHTML="";
+
 if(!str) return;
+
 str.split(",").forEach(t=>{
 let tag=document.createElement("span");
 tag.className="tag";
@@ -530,7 +527,6 @@ renderHex("orig",orig);
 renderHex("nuc",nuc);
 renderHex("out",out);
 
-/* TRIGRAMS */
 if(orig){
 document.getElementById("top-trigram").innerText=orig.top||"";
 document.getElementById("bottom-trigram").innerText=orig.bottom||"";
@@ -538,13 +534,14 @@ renderTags("top-tags",orig.topEH);
 renderTags("bottom-tags",orig.bottomEH);
 }
 
-/* MERIDIANS AUTO */
 let m=[];
+
 [orig,nuc,out].forEach(h=>{
 if(h?.meridians){
 m=m.concat(h.meridians.split(",").map(x=>x.trim()));
 }
 });
+
 activeMeridians=[...new Set(m)];
 
 renderMeridianFilter();
@@ -554,16 +551,22 @@ renderFormulas();
 
 /* RENDER HEX */
 function renderHex(p,h){
+
 if(!h) return;
+
 document.getElementById(p+"-title").innerText=
 `${h.number} ${h.chinese} ${h.name}\n${h.english}`;
+
 renderTags(p+"-tags",h.meridians);
 document.getElementById(p+"-notes").innerText=h.notes;
 }
 
 function renderInfo(){
-let h=currentHex==="orig"?findHex(getBinary(lines))
-:currentHex==="nuc"?findHex(getBinary(getNuclear()))
+
+let h=currentHex==="orig"
+?findHex(getBinary(lines))
+:currentHex==="nuc"
+?findHex(getBinary(getNuclear()))
 :findHex(getBinary(getOutcome()));
 
 if(!h) return;
@@ -572,42 +575,56 @@ document.getElementById("hex-info").innerText=
 `${h.infoS}\n${h.infoT}\n${h.infoU}\n${h.infoV}\n${h.infoW}`;
 }
 
-function selectHex(t){ currentHex=t; renderInfo(); }
+function selectHex(t){
+currentHex=t;
+renderInfo();
+}
+
 function toggleInfo(){
-  let box = document.getElementById("hex-info");
-  let header = document.getElementById("hex-header");
 
-  box.classList.toggle("hidden");
+let box=document.getElementById("hex-info");
+let header=document.getElementById("hex-header");
 
-  if(box.classList.contains("hidden")){
-    header.innerText = "Hexagram Info ▶";
-  } else {
-    header.innerText = "Hexagram Info ▼";
-  }
+box.classList.toggle("hidden");
+
+if(box.classList.contains("hidden")){
+header.innerText="Hexagram Info ▶";
+}else{
+header.innerText="Hexagram Info ▼";
+}
 }
 
 /* MERIDIAN FILTER */
 function renderMeridianFilter(){
-let c=document.getElementById("meridian-filter"); c.innerHTML="";
+
+let c=document.getElementById("meridian-filter");
+c.innerHTML="";
+
 MERIDIANS.forEach(m=>{
+
 let tag=document.createElement("span");
 tag.className="tag "+(activeMeridians.includes(m)?"active":"");
 tag.innerText=m;
+
 tag.onclick=()=>{
+
 if(activeMeridians.includes(m)){
 activeMeridians=activeMeridians.filter(x=>x!==m);
 }else{
 activeMeridians.push(m);
 }
+
 renderMeridianFilter();
 renderFormulas();
 };
+
 c.appendChild(tag);
 });
 }
 
 /* SYMPTOM FILTERS */
 function buildSymptomFilters(){
+
 let c=document.getElementById("symptom-filters");
 c.innerHTML="";
 
@@ -616,41 +633,33 @@ symptomNames.forEach((name,i)=>{
 let wrap=document.createElement("div");
 wrap.className="dropdown";
 
-/* BUTTON */
 let btn=document.createElement("button");
 btn.innerText=name;
 btn.style.fontSize="10px";
 btn.style.padding="4px 6px";
 
-/* DROPDOWN PANEL */
 let panel=document.createElement("div");
 panel.className="dropdown-content";
-panel.onclick = (e) => e.stopPropagation();
-  
-/* TOGGLE */
-btn.onclick = (e)=>{
-  e.stopPropagation();
 
-  /* 🔥 CLOSE ALL OTHER DROPDOWNS FIRST */
-  document.querySelectorAll(".dropdown-content").forEach(p=>{
-    if(p !== panel) p.style.display = "none";
-  });
+panel.onclick=(e)=>e.stopPropagation();
 
-  /* TOGGLE CURRENT */
-  panel.style.display = panel.style.display==="block" ? "none" : "block";
+btn.onclick=(e)=>{
+
+e.stopPropagation();
+
+document.querySelectorAll(".dropdown-content").forEach(p=>{
+if(p!==panel) p.style.display="none";
+});
+
+panel.style.display=
+panel.style.display==="block"?"none":"block";
 };
 
-/* 🔥 KEEP DROPDOWN OPEN WHEN CLICKING INSIDE */
-panel.onclick = (e)=> e.stopPropagation();
-  
-/* 🔥 THIS IS THE KEY ADD */
-panel.onclick = (e)=> e.stopPropagation();
-
-/* BUILD OPTIONS */
 let set=new Set();
 
 formulaData.forEach(f=>{
 let val=f.raw[symptomCols[i]]?.v;
+
 if(val){
 val.split(",").forEach(v=>set.add(v.trim()));
 }
@@ -663,12 +672,12 @@ let label=document.createElement("label");
 let cb=document.createElement("input");
 cb.type="checkbox";
 
-/* PRESERVE CHECK STATE */
 if(symptomFilters[name]?.includes(s)){
 cb.checked=true;
 }
 
 cb.onchange=()=>{
+
 if(!symptomFilters[name]) symptomFilters[name]=[];
 
 if(cb.checked){
@@ -690,32 +699,36 @@ c.appendChild(wrap);
 });
 
 if(!window.dropdownListenerAdded){
-  document.addEventListener("click",()=>{
-    document.querySelectorAll(".dropdown-content").forEach(p=>{
-      p.style.display="none";
-    });
-  });
-  window.dropdownListenerAdded = true;
+
+document.addEventListener("click",()=>{
+document.querySelectorAll(".dropdown-content").forEach(p=>{
+p.style.display="none";
+});
+});
+
+window.dropdownListenerAdded=true;
 }
 }
-  
+
 function handleSearchInput(){
-  let input = document.getElementById("search-bar");
-  let clearBtn = document.getElementById("clear-search");
 
-  clearBtn.style.display = input.value ? "block" : "none";
+let input=document.getElementById("search-bar");
+let clearBtn=document.getElementById("clear-search");
 
-  renderFormulas();
+clearBtn.style.display=input.value?"block":"none";
+
+renderFormulas();
 }
 
 function clearSearch(){
-  let input = document.getElementById("search-bar");
-  let clearBtn = document.getElementById("clear-search");
 
-  input.value = "";
-  clearBtn.style.display = "none";
+let input=document.getElementById("search-bar");
+let clearBtn=document.getElementById("clear-search");
 
-  renderFormulas();  // ✅ this was missing properly
+input.value="";
+clearBtn.style.display="none";
+
+renderFormulas();
 }
 
 /* FORMULA RENDER */
@@ -731,117 +744,126 @@ let totalCount=0;
 
 formulaData.forEach(f=>{
 
-  /* 🔥 SEARCH MODE OVERRIDES FILTERS */
-  if(search){
-    let text = (f.name + " " + f.meridians + " " + f.category).toLowerCase();
-    if(!text.includes(search)) return;
-  } else {
+if(search){
 
-    /* MERIDIAN FILTER */
-    if(!f.meridians.split(",").some(m=>activeMeridians.includes(m.trim()))) return;
+let text=(f.name+" "+f.meridians+" "+f.category).toLowerCase();
 
-    /* SYMPTOM FILTER */
-    for(let i=0;i<7;i++){
-      let selected=symptomFilters[symptomNames[i]];
-      if(selected?.length){
-        let val=f.raw[symptomCols[i]]?.v||"";
-        if(!selected.some(s=>val.includes(s))) return;
-      }
-    }
+if(!text.includes(search)) return;
 
-  }
+}else{
 
-  /* SCORE */
-  let score=0;
+if(!f.meridians.split(",").some(m=>activeMeridians.includes(m.trim()))) return;
 
-  let formulaMeridians = f.meridians
-    ? f.meridians.split(",").map(m=>m.trim()).filter(Boolean)
-    : [];
+for(let i=0;i<7;i++){
 
-  let matched = formulaMeridians.filter(m =>
-    activeMeridians.includes(m)
-  ).length;
+let selected=symptomFilters[symptomNames[i]];
 
-  let density = formulaMeridians.length
-    ? matched / formulaMeridians.length
-    : 0;
+if(selected?.length){
 
-  score += density * 10;
-  f.mDensity = density;
+let val=f.raw[symptomCols[i]]?.v||"";
 
-  for(let i=0;i<7;i++){
-    let selected=symptomFilters[symptomNames[i]];
-    if(selected?.length){
-      let val=f.raw[symptomCols[i]]?.v||"";
-      selected.forEach(s=>{
-        if(val.includes(s)) score+=3;
-      });
-    }
-  }
+if(!selected.some(s=>val.includes(s))) return;
+}
+}
+}
 
-  f.score=score;
+/* SCORE */
+let score=0;
 
-  if(!grouped[f.category]) grouped[f.category]=[];
-  grouped[f.category].push(f);
+let formulaMeridians=f.meridians
+?f.meridians.split(",").map(m=>m.trim()).filter(Boolean)
+:[];
 
-  totalCount++;
+let matched=formulaMeridians.filter(m=>
+activeMeridians.includes(m)
+).length;
+
+let density=formulaMeridians.length
+?matched/formulaMeridians.length
+:0;
+
+score+=density*10;
+f.mDensity=density;
+
+for(let i=0;i<7;i++){
+
+let selected=symptomFilters[symptomNames[i]];
+
+if(selected?.length){
+
+let val=f.raw[symptomCols[i]]?.v||"";
+
+selected.forEach(s=>{
+if(val.includes(s)) score+=3;
+});
+}
+}
+
+f.score=score;
+
+if(!grouped[f.category]) grouped[f.category]=[];
+
+grouped[f.category].push(f);
+totalCount++;
 
 });
 
 document.getElementById("formula-count").innerText=totalCount;
 
-let cats = Object.keys(grouped);
-let orderedCats = [];
+let cats=Object.keys(grouped);
+let orderedCats=[];
 
 ["T-Tonify Qi","T-Tonify Yin"].forEach(cat=>{
-  if(grouped[cat]) orderedCats.push(cat);
+if(grouped[cat]) orderedCats.push(cat);
 });
 
 cats.forEach(cat=>{
-  if(!orderedCats.includes(cat)){
-    orderedCats.push(cat);
-  }
+if(!orderedCats.includes(cat)){
+orderedCats.push(cat);
+}
 });
 
+/* ALL FORMULA CATEGORIES ARE PUBLIC */
 orderedCats.forEach(cat=>{
 
-  grouped[cat].sort((a,b)=>b.score-a.score);
+grouped[cat].sort((a,b)=>b.score-a.score);
 
-  let head=document.createElement("div");
-  head.className="category-header";
-  head.innerText=`${cat} (${grouped[cat].length})`;
+let head=document.createElement("div");
+head.className="category-header";
+head.innerText=`${cat} (${grouped[cat].length})`;
 
-  let box=document.createElement("div");
-  box.classList.add("hidden");
+let box=document.createElement("div");
+box.classList.add("hidden");
 
-  head.onclick=()=>box.classList.toggle("hidden");
+head.onclick=()=>box.classList.toggle("hidden");
 
-  grouped[cat].forEach(f=>{
+grouped[cat].forEach(f=>{
 
-    let row=document.createElement("div");
-    row.className="formula-row";
+let row=document.createElement("div");
+row.className="formula-row";
 
-    let name=document.createElement("div");
-    name.className="formula-name";
-    name.innerText=`${f.name} (${Math.round(f.mDensity*100)}%)`;
+let name=document.createElement("div");
+name.className="formula-name";
+name.innerText=`${f.name} (${Math.round(f.mDensity*100)}%)`;
 
-    let tags=document.createElement("div");
-    tags.className="formula-tags";
-    tags.innerText=f.meridians;
+let tags=document.createElement("div");
+tags.className="formula-tags";
+tags.innerText=f.meridians;
 
-    row.append(name,tags);
-    row.onclick=()=>showPopup(f);
+row.append(name,tags);
+row.onclick=()=>showPopup(f);
 
-    box.appendChild(row);
-  });
+box.appendChild(row);
+});
 
-  c.append(head,box);
+c.append(head,box);
 
 });
 }
-  
+
 /* POPUP */
 function showPopup(f){
+
 let p=document.getElementById("popup");
 p.innerHTML="";
 p.classList.remove("hidden");
@@ -850,12 +872,16 @@ let close=document.createElement("button");
 close.innerText="Close";
 close.style.marginBottom="10px";
 close.onclick=()=>p.classList.add("hidden");
+
 p.appendChild(close);
 
 f.raw.slice(0,17).forEach((c,i)=>{
+
 if(c?.v){
+
 let d=document.createElement("div");
 d.innerHTML=`<b>${headers[i]}:</b> ${c.v}`;
+
 p.appendChild(d);
 }
 });
@@ -864,11 +890,15 @@ p.appendChild(d);
 /* LOAD */
 async function loadAll(){
 
-let r=await fetch(`https://docs.google.com/spreadsheets/d/1eYJ26LpAL3XV9l95-6r4nEvR3m_ksITatkMH4eKxlN4/gviz/tq?tqx=out:json`);
+let r=await fetch(
+`https://docs.google.com/spreadsheets/d/1eYJ26LpAL3XV9l95-6r4nEvR3m_ksITatkMH4eKxlN4/gviz/tq?tqx=out:json`
+);
+
 let t=await r.text();
 let j=JSON.parse(t.substring(47).slice(0,-2));
 
 hexData=j.table.rows.map(r=>({
+
 number:r.c[0]?.v,
 binary:String(r.c[1]?.v).padStart(6,"0"),
 name:r.c[2]?.v,
@@ -887,19 +917,25 @@ infoT:r.c[19]?.v,
 infoU:r.c[20]?.v,
 infoV:r.c[21]?.v,
 infoW:r.c[22]?.v
+
 }));
 
-r=await fetch(`https://docs.google.com/spreadsheets/d/1aHGUMyg-524vwzfcEcs8JPFePnbj5Ss06QI7o7T8UqU/gviz/tq?tqx=out:json&gid=282292594`);
+r=await fetch(
+`https://docs.google.com/spreadsheets/d/1aHGUMyg-524vwzfcEcs8JPFePnbj5Ss06QI7o7T8UqU/gviz/tq?tqx=out:json&gid=282292594`
+);
+
 t=await r.text();
 j=JSON.parse(t.substring(47).slice(0,-2));
 
 headers=j.table.rows[0].c.map(c=>c?.v||"");
 
 formulaData=j.table.rows.slice(1).map(r=>({
+
 raw:r.c,
 name:r.c[0]?.v||"",
 category:r.c[3]?.v||"",
 meridians:r.c[4]?.v||""
+
 }));
 
 buildSymptomFilters();
@@ -907,30 +943,29 @@ update();
 }
 
 function randomHexagram(){
+
 lines=Array.from({length:6},()=>Math.random()>0.5?1:0);
+
 moving=Array.from({length:6},()=>Math.random()>0.5);
+
 update();
 }
 
-function unlockAccess(){
+/* NO PASSWORD FUNCTION IS NEEDED */
 
-  let code = prompt("Enter access code:"); /* CHANGE VALID CODES HERE <----------------------------------- */
+window.onload=()=>{
 
-  const VALID_CODES = {
-    "tcm2027": "2027",
-    "tcm12": "2028",
-    "tcm10": "2026"
-  };
+loadAbbreviations();
+loadAll();
 
- 
-window.onload = () => {
-  loadAbbreviations();
-  loadAll();
 };
 
 async function loadAbbreviations(){
 
-let r=await fetch(`https://docs.google.com/spreadsheets/d/1wno0UdDX_jOYT58L0x60ngOg8SyTomynw2X2ZOe3v34/gviz/tq?tqx=out:json&gid=403913474`);
+let r=await fetch(
+`https://docs.google.com/spreadsheets/d/1wno0UdDX_jOYT58L0x60ngOg8SyTomynw2X2ZOe3v34/gviz/tq?tqx=out:json&gid=403913474`
+);
+
 let t=await r.text();
 let j=JSON.parse(t.substring(47).slice(0,-2));
 
@@ -943,36 +978,47 @@ table.style.borderCollapse="collapse";
 table.style.fontSize="11px";
 table.style.lineHeight="1.0";
 
-/* DATA */
 rows.forEach(r=>{
+
 let tr=document.createElement("tr");
+
 r.c.forEach(c=>{
+
 let td=document.createElement("td");
+
 td.innerText=c?.v||"";
 td.style.padding="2px 4px";
 td.style.fontSize="11px";
 td.style.lineHeight="1.0";
 td.style.verticalAlign="top";
+
 tr.appendChild(td);
-});
-table.appendChild(tr);
+
 });
 
-let container = document.getElementById("abbrev-table");
-container.innerHTML = "";   // 🔥 prevents duplicates / stale state
+table.appendChild(tr);
+
+});
+
+let container=document.getElementById("abbrev-table");
+
+container.innerHTML="";
 container.appendChild(table);
+
 }
-  
+
 </script>
 
-<footer style="margin-top:40px; padding:20px; text-align:center; font-size:14px; color:#666;">
-  <p>© 2026 Plum Blossom TCM</p>
-  <p>
-    <a href="privacy.html">Privacy Policy</a> |
-    <a href="disclaimer.html">Disclaimer</a>
-  </p>
-</footer>
+<footer style="margin-top:40px;padding:20px;text-align:center;font-size:14px;color:#666;">
 
+<p>© 2026 Plum Blossom TCM</p>
+
+<p>
+<a href="privacy.html">Privacy Policy</a> |
+<a href="disclaimer.html">Disclaimer</a>
+</p>
+
+</footer>
 
 </body>
 </html>
